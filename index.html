@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cleaning Services in Fredericksburg | Theresa Marie Cleaning Company</title>
+  <meta name="description" content="Friendly, detail-focused cleaning in Fredericksburg by Theresa Marie Cleaning Company. Residential, deep, carpet, move-in/out, and eco-friendly options." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #3b82a0;
+      --primary-dark: #2c6a84;
+      --primary-light: #e8f4f8;
+      --text: #1e293b;
+      --text-muted: #64748b;
+      --bg: #f8fafc;
+      --white: #ffffff;
+      --border: #e2e8f0;
+      --radius: 12px;
+      --shadow: 0 4px 20px rgba(0,0,0,0.06);
+      --shadow-lg: 0 10px 40px rgba(0,0,0,0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.6;
+    }
+
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Top bar */
+    .top-bar {
+      background: #f59e0b;
+      color: #fff;
+      text-align: center;
+      font-size: 0.875rem;
+      padding: 0.5rem;
+      font-weight: 500;
+    }
+
+    /* Trust badges */
+    .trust-bar {
+      background: #f1f5f9;
+      border-bottom: 1px solid var(--border);
+      padding: 0.75rem 0;
+    }
+    .trust-bar .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem 1.5rem;
+    }
+    .trust-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.35rem 0.9rem;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+    .trust-badge svg { width: 14px; height: 14px; color: var(--primary); }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.85rem 0;
+      gap: 1rem;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: var(--primary-dark);
+    }
+    .logo-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #d4e8ef, #a8d0df);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      border: 2px solid #c5dce6;
+      line-height: 1.1;
+      text-align: center;
+      padding: 4px;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+    }
+    nav a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text);
+      transition: color 0.2s;
+    }
+    nav a:hover { color: var(--primary); }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    .phone-link {
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      padding: 0.7rem 1.35rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      border: none;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: white;
+    }
+    .btn-primary:hover {
+      background: var(--primary-dark);
+      transform: translateY(-1px);
+    }
+    .btn-outline {
+      background: transparent;
+      border: 1.5px solid var(--border);
+      color: var(--text);
+    }
+    .btn-outline:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+    .btn-lg { padding: 0.9rem 1.6rem; font-size: 1rem; }
+
+    .mobile-toggle {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+      color: var(--text);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 4.5rem 0 3.5rem;
+      background: linear-gradient(180deg, #f0f7fa 0%, var(--white) 100%);
+      text-align: center;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: #e2eef3;
+      color: var(--primary-dark);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 0.4rem 1rem;
+      border-radius: 999px;
+      margin-bottom: 1.25rem;
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(2.6rem, 6vw, 4.2rem);
+      font-weight: 700;
+      line-height: 1.1;
+      color: #1e3a4c;
+      margin-bottom: 1.25rem;
+    }
+    .hero h1 span {
+      display: block;
+      color: var(--primary);
+    }
+    .hero p {
+      font-size: 1.15rem;
+      color: var(--text-muted);
+      max-width: 520px;
+      margin: 0 auto 2rem;
+    }
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      justify-content: center;
+    }
+
+    /* Section common */
+    section { padding: 4.5rem 0; }
+    .section-label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-bottom: 0.6rem;
+    }
+    .section-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.8rem, 3.5vw, 2.4rem);
+      font-weight: 700;
+      color: #1e3a4c;
+      margin-bottom: 1rem;
+      line-height: 1.25;
+    }
+    .section-lead {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      max-width: 560px;
+      margin-bottom: 2.5rem;
+    }
+
+    /* Services */
+    .services { background: var(--bg); }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+    }
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem 1.4rem;
+      transition: box-shadow 0.2s, transform 0.2s;
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+    }
+    .service-card:hover {
+      box-shadow: var(--shadow);
+      transform: translateY(-2px);
+    }
+    .service-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--primary-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: var(--primary);
+    }
+    .service-card h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+    }
+    .service-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* About */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3.5rem;
+      align-items: center;
+    }
+    .about-content .checks {
+      margin: 1.5rem 0 2rem;
+    }
+    .checks li {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 0.65rem;
+      font-weight: 500;
+    }
+    .checks li svg {
+      width: 20px;
+      height: 20px;
+      color: var(--primary);
+      flex-shrink: 0;
+    }
+    .about-photo {
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      aspect-ratio: 4/3;
+      object-fit: cover;
+      width: 100%;
+    }
+
+    /* Why */
+    .why {
+      background: linear-gradient(135deg, #1e3a4c 0%, #2c5a6e 100%);
+      color: white;
+      text-align: center;
+    }
+    .why .section-label { color: #a8d0df; }
+    .why .section-title { color: white; }
+    .why .section-lead { color: #c5dce6; margin-left: auto; margin-right: auto; }
+    .why-features {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.5rem 2.5rem;
+      margin-top: 2rem;
+    }
+    .why-features li {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 500;
+    }
+    .why-features svg { color: #7dd3a8; }
+
+    /* Testimonials */
+    .testimonials { background: var(--bg); }
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+    .testimonial-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .stars {
+      color: #f59e0b;
+      letter-spacing: 2px;
+      margin-bottom: 0.9rem;
+      font-size: 0.95rem;
+    }
+    .testimonial-card blockquote {
+      font-size: 0.95rem;
+      color: var(--text);
+      margin-bottom: 1.25rem;
+      line-height: 1.55;
+    }
+    .testimonial-author {
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .testimonial-role {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 3rem;
+      align-items: start;
+    }
+    .contact-info h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.4rem;
+    }
+    .contact-item {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      align-items: flex-start;
+    }
+    .contact-item .icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--primary-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+      flex-shrink: 0;
+    }
+    .contact-item a { color: var(--primary); font-weight: 500; }
+    .contact-item a:hover { text-decoration: underline; }
+
+    .form-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem;
+      box-shadow: var(--shadow);
+    }
+    .form-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 1.25rem;
+    }
+    .form-group {
+      margin-bottom: 1.1rem;
+    }
+    .form-group label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 500;
+      margin-bottom: 0.35rem;
+      color: var(--text);
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 0.7rem 0.9rem;
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-family: inherit;
+      transition: border-color 0.2s;
+      background: var(--white);
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+    .form-group textarea { min-height: 100px; resize: vertical; }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    /* Areas */
+    .areas { background: var(--bg); }
+    .areas-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+    }
+    .area-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem 1.1rem;
+      text-align: center;
+      transition: box-shadow 0.2s;
+    }
+    .area-card:hover { box-shadow: var(--shadow); }
+    .area-card h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+    .area-card p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* FAQ */
+    .faq-list { max-width: 720px; }
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 0;
+    }
+    .faq-item summary {
+      font-weight: 600;
+      font-size: 1.05rem;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after {
+      content: '+';
+      font-size: 1.4rem;
+      color: var(--primary);
+      font-weight: 400;
+    }
+    .faq-item[open] summary::after { content: '−'; }
+    .faq-item p {
+      margin-top: 0.75rem;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    /* Footer */
+    footer {
+      background: #1e3a4c;
+      color: #c5dce6;
+      padding: 3.5rem 0 2rem;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      gap: 2.5rem;
+      margin-bottom: 2.5rem;
+    }
+    .footer-brand .logo { color: white; margin-bottom: 0.75rem; }
+    .footer-brand p {
+      font-size: 0.9rem;
+      line-height: 1.55;
+      max-width: 280px;
+    }
+    footer h4 {
+      color: white;
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    footer ul li { margin-bottom: 0.5rem; }
+    footer a {
+      font-size: 0.9rem;
+      transition: color 0.2s;
+    }
+    footer a:hover { color: white; }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.12);
+      padding-top: 1.5rem;
+      font-size: 0.85rem;
+      text-align: center;
+      color: #8ba3b0;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      nav { display: none; }
+      .mobile-toggle { display: block; }
+      .header-actions .phone-link { display: none; }
+      .about-grid,
+      .contact-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .form-row { grid-template-columns: 1fr; }
+      .about-photo { order: -1; max-height: 320px; object-fit: cover; }
+    }
+    @media (max-width: 600px) {
+      .hero { padding: 3rem 0 2.5rem; }
+      section { padding: 3.25rem 0; }
+      .trust-bar .container { gap: 0.5rem; }
+    }
+
+    /* Mobile nav */
+    .mobile-nav {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: var(--white);
+      z-index: 200;
+      padding: 1.5rem;
+      flex-direction: column;
+    }
+    .mobile-nav.open { display: flex; }
+    .mobile-nav-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 2rem;
+    }
+    .mobile-nav a {
+      font-size: 1.15rem;
+      font-weight: 500;
+      padding: 0.85rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .mobile-nav .btn { margin-top: 1.5rem; width: 100%; }
+  </style>
+</head>
+<body>
+  <!-- Preview notice (remove in production) -->
+  <div class="top-bar">This is a replica of the original Zarla preview — not affiliated with Zarla</div>
+
+  <!-- Trust bar -->
+  <div class="trust-bar">
+    <div class="container">
+      <span class="trust-badge">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+        Reliable local service
+      </span>
+      <span class="trust-badge">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+        Eco-friendly options
+      </span>
+      <span class="trust-badge">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        Flexible scheduling
+      </span>
+      <span class="trust-badge">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+        Detail-focused cleaning
+      </span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <div class="logo-mark">TM</div>
+        <span>Theresa Marie</span>
+      </a>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#about">Why Theresa Marie</a>
+        <a href="#testimonials">Examples</a>
+        <a href="#faq">FAQs</a>
+        <a href="#areas">Areas I Serve</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a href="tel:5403006135" class="phone-link">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          540-300-6135
+        </a>
+        <a href="#contact" class="btn btn-primary">Get a Free Quote</a>
+        <button class="mobile-toggle" aria-label="Open menu" onclick="document.getElementById('mobileNav').classList.add('open')">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav-header">
+      <a href="#" class="logo">
+        <div class="logo-mark">TM</div>
+        <span>Theresa Marie</span>
+      </a>
+      <button onclick="document.getElementById('mobileNav').classList.remove('open')" style="background:none;border:none;font-size:1.5rem;cursor:pointer;">✕</button>
+    </div>
+    <a href="#services" onclick="document.getElementById('mobileNav').classList.remove('open')">Services</a>
+    <a href="#about" onclick="document.getElementById('mobileNav').classList.remove('open')">Why Theresa Marie</a>
+    <a href="#testimonials" onclick="document.getElementById('mobileNav').classList.remove('open')">Examples</a>
+    <a href="#faq" onclick="document.getElementById('mobileNav').classList.remove('open')">FAQs</a>
+    <a href="#areas" onclick="document.getElementById('mobileNav').classList.remove('open')">Areas I Serve</a>
+    <a href="#contact" onclick="document.getElementById('mobileNav').classList.remove('open')">Contact</a>
+    <a href="tel:5403006135" class="btn btn-primary">Call 540-300-6135</a>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <span class="hero-badge">Fredericksburg Cleaning</span>
+      <h1>Cleaner in<br><span>Fredericksburg</span></h1>
+      <p>Friendly, detail-focused cleaning that gives your home or workplace one less thing to worry about.</p>
+      <div class="hero-ctas">
+        <a href="#contact" class="btn btn-primary btn-lg">Get a Free Quote</a>
+        <a href="#services" class="btn btn-outline btn-lg">See Our Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="services" id="services">
+    <div class="container">
+      <p class="section-label">Thorough Cleaning. Thoughtful Care.</p>
+      <h2 class="section-title">Practical solutions for your Fredericksburg home</h2>
+      <p class="section-lead">From everyday upkeep to big transitions, I have a practical cleaning solution for your Fredericksburg home.</p>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+          </div>
+          <div>
+            <h3>Residential Cleaning</h3>
+            <p>Keep your Fredericksburg home fresh and comfortable with reliable weekly, biweekly, or monthly cleaning tailored to your routine.</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <div>
+            <h3>Deep Cleaning</h3>
+            <p>A thorough refresh for baseboards, corners, and surfaces that need extra attention — the reset your home deserves.</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+          </div>
+          <div>
+            <h3>Carpet Cleaning</h3>
+            <p>Lift tracked-in dirt and refresh tired carpets in homes, offices, and rental properties across Fredericksburg.</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/></svg>
+          </div>
+          <div>
+            <h3>Move-In/Out Cleaning</h3>
+            <p>Start fresh or leave well with detailed cleaning for every important room and surface when you're moving.</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+          </div>
+          <div>
+            <h3>Eco-Friendly Cleaning</h3>
+            <p>Choose effective cleaning options with gentler products for your household, team, and environment.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content">
+          <p class="section-label">The Person Behind the Polish</p>
+          <h2 class="section-title">Meet Theresa Marie</h2>
+          <p style="color: var(--text-muted); margin-bottom: 1rem;">
+            I'm Theresa, and I've been cleaning homes and businesses across Fredericksburg for over a decade. I treat every space like it's my own — with care, attention, and a genuine commitment to making your life easier and healthier. A clean home is a healthy home, and that matters to me. My clients trust me because I show up, listen, and deliver the same thorough, dependable service every single time.
+          </p>
+          <ul class="checks">
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              12+ years serving Fredericksburg and Virginia
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              Eco-friendly cleaning options
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              Flexible, reliable scheduling
+            </li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Book Your Cleaning</a>
+        </div>
+        <div>
+          <img
+            class="about-photo"
+            src="https://storage.googleapis.com/zarla-assets/site-images/350e1310-546d-4bd7-bfad-1ae8470cf6a0/aec0cae0-80d2-495c-baf5-e91779401e70.jpg"
+            alt="Theresa Marie"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why section -->
+  <section class="why">
+    <div class="container">
+      <p class="section-label">A Cleaner Routine</p>
+      <h2 class="section-title">Clean, Healthy Home in Fredericksburg</h2>
+      <p class="section-lead">
+        Many cleaning companies will cut corners. I provide the same dependable, careful, thorough cleaning to each of my clients that I do in my own home. A clean home is a healthy home. My personal satisfaction in my work comes from you feeling good and being healthy.
+      </p>
+      <ul class="why-features">
+        <li>
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+          Attentive Cleaning
+        </li>
+        <li>
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+          Clear Communication
+        </li>
+        <li>
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+          Flexible scheduling
+        </li>
+      </ul>
+      <div style="margin-top: 2.5rem; display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+        <a href="#contact" class="btn btn-primary btn-lg">Get a Free Quote</a>
+        <a href="tel:5403006135" class="btn btn-outline btn-lg" style="border-color: rgba(255,255,255,0.4); color: white;">Call 540-300-6135</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <p class="section-label">Kind Words</p>
+      <h2 class="section-title">Clients feel the difference</h2>
+      <div class="testimonial-grid" style="margin-top: 2rem;">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>“Theresa is very thorough, dedicated, trustworthy and a pleasure to have around the home. We highly recommend her.”</blockquote>
+          <div class="testimonial-author">Ares Manos</div>
+          <div class="testimonial-role">Homeowner</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>“Our small office near College Heights looks polished every Monday morning. Theresa Marie is dependable, thorough, and easy to coordinate with.”</blockquote>
+          <div class="testimonial-author">Daniel Brooks</div>
+          <div class="testimonial-role">Small business owner</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>“The carpet cleaning removed years of tracked-in dirt from our Fredericksburg rental. Theresa explained the process clearly and left everything fresh without a strong chemical smell.”</blockquote>
+          <div class="testimonial-author">Rachel Nguyen</div>
+          <div class="testimonial-role">Fredericksburg renter</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★</div>
+          <blockquote>“We called Theresa Marie after a renovation in Falmouth, and the post-construction cleanup was exactly what we needed. Fine dust was gone from the floors, windows, and built-ins.”</blockquote>
+          <div class="testimonial-author">Chris Miller</div>
+          <div class="testimonial-role">Falmouth homeowner</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>“The organizing service helped us turn a crowded home office into a space we actually enjoy using. Theresa was patient, practical, and never judgmental.”</blockquote>
+          <div class="testimonial-author">Laura Bennett</div>
+          <div class="testimonial-role">Spotsylvania homeowner</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <p class="section-label">Let’s plan your cleaner space</p>
+      <h2 class="section-title">Get in touch</h2>
+      <div class="contact-grid" style="margin-top: 2rem;">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            </div>
+            <div>
+              <h3>Call us</h3>
+              <a href="tel:5403006135">540-300-6135</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            </div>
+            <div>
+              <h3>Email us</h3>
+              <a href="mailto:theresamariecleaningco@yahoo.com">theresamariecleaningco@yahoo.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <div>
+              <h3>Opening hours</h3>
+              <p style="color: var(--text-muted); font-size: 0.95rem;">Mon – Fri: 8:00 AM – 5:00 PM<br>Sat – Sun: Closed</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h3>Quote Request</h3>
+          <form onsubmit="event.preventDefault(); alert('Thank you! In a live site this would send your request. Please call or email Theresa Marie directly.');">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name *</label>
+                <input type="text" id="name" name="name" required placeholder="Your name" />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone *</label>
+                <input type="tel" id="phone" name="phone" required placeholder="(540) 000-0000" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" required placeholder="you@example.com" />
+            </div>
+            <div class="form-group">
+              <label for="service">Service needed *</label>
+              <select id="service" name="service" required>
+                <option value="">Select...</option>
+                <option>Residential Cleaning</option>
+                <option>Deep Cleaning</option>
+                <option>Carpet Cleaning</option>
+                <option>Move-In/Out Cleaning</option>
+                <option>Eco-Friendly Cleaning</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Additional details</label>
+              <textarea id="message" name="message" placeholder="Tell me a bit about your space or schedule..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Request Free Quote</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Areas -->
+  <section class="areas" id="areas">
+    <div class="container">
+      <p class="section-label">Find Me</p>
+      <h2 class="section-title">Cleaning services across Fredericksburg and nearby communities</h2>
+      <div class="areas-grid" style="margin-top: 2rem;">
+        <div class="area-card">
+          <h3>Downtown Fredericksburg</h3>
+          <p>Serving the heart of Fredericksburg</p>
+        </div>
+        <div class="area-card">
+          <h3>College Heights</h3>
+          <p>Professional cleaning in College Heights</p>
+        </div>
+        <div class="area-card">
+          <h3>Idlewild</h3>
+          <p>Trusted cleaning services in Idlewild</p>
+        </div>
+        <div class="area-card">
+          <h3>White Oak</h3>
+          <p>Quality cleaning for White Oak residents</p>
+        </div>
+        <div class="area-card">
+          <h3>Chancellor</h3>
+          <p>Dependable cleaning in Chancellor</p>
+        </div>
+        <div class="area-card">
+          <h3>Falmouth</h3>
+          <p>Serving the Falmouth community</p>
+        </div>
+        <div class="area-card">
+          <h3>Stafford</h3>
+          <p>Cleaning services throughout Stafford</p>
+        </div>
+        <div class="area-card">
+          <h3>Spotsylvania</h3>
+          <p>Professional cleaning in Spotsylvania</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <p class="section-label">Questions</p>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <div class="faq-list" style="margin-top: 1.5rem;">
+        <details class="faq-item">
+          <summary>What cleaning services do you offer?</summary>
+          <p>I offer a full range of cleaning services including residential cleaning, deep cleaning, carpet cleaning, move-in/out cleaning, and eco-friendly cleaning.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do you offer eco-friendly cleaning options?</summary>
+          <p>Yes, I provide eco-friendly cleaning options using gentler products that are effective for your household, team, and the environment.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How do I get a free quote?</summary>
+          <p>You can request a free quote through the contact form on this website or by calling me at 540-300-6135. I'll review your project details and send you a quote within 1 business day.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What areas of Fredericksburg do you serve?</summary>
+          <p>I serve Downtown Fredericksburg, College Heights, Idlewild, White Oak, Chancellor, Falmouth, Stafford, and Spotsylvania.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I schedule recurring cleaning appointments?</summary>
+          <p>Yes, I offer flexible recurring appointments — weekly, biweekly, or monthly — tailored to fit your routine and budget.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <div class="logo-mark" style="background: rgba(255,255,255,0.15); border-color: rgba(255,255,255,0.3); color: white;">TM</div>
+            <span>Theresa Marie</span>
+          </a>
+          <p>Theresa Marie Cleaning Company — detail-focused cleaning for homes and businesses across Fredericksburg and nearby communities. Reliable, eco-friendly, and built around your schedule.</p>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Residential Cleaning</a></li>
+            <li><a href="#services">Deep Cleaning</a></li>
+            <li><a href="#services">Carpet Cleaning</a></li>
+            <li><a href="#services">Move-In/Out Cleaning</a></li>
+            <li><a href="#services">Eco-Friendly Cleaning</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#faq">FAQs</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:5403006135">540-300-6135</a></li>
+            <li><a href="mailto:theresamariecleaningco@yahoo.com">theresamariecleaningco@yahoo.com</a></li>
+            <li>Mon – Fri: 8:00 AM – 5:00 PM</li>
+            <li>Sat – Sun: Closed</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 Theresa Marie Cleaning Company. All rights reserved.
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
